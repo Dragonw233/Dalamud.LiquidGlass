@@ -1,0 +1,15 @@
+{
+  "Author": "岚玉棠",
+  "Name": "Dalamud.LiquidGlass",
+  "InternalName": "Dalamud.LiquidGlass",
+  "Punchline": "Next-gen DX11 Liquid Glass & Flexbox Declarative UI Engine for Dalamud.",
+  "Description": "Decoupled C++20 DirectX 11 + HLSL SDF/LiquidGlass UI engine with C# declarative SDK for Final Fantasy XIV. 内置 Flexbox 布局、DirectWrite 中文图集、弹簧物理动画与 JSON 主题热重载。",
+  "RepoUrl": "https://github.com/Dragonw233/Dalamud.LiquidGlass",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "UI",
+    "Graphics",
+    "DirectX11",
+    "LiquidGlass"
+  ]
+}

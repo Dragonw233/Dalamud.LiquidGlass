@@ -1,0 +1,31 @@
+<Project Sdk="Dalamud.CN.NET.Sdk/15.0.0">
+
+  <PropertyGroup>
+    <AssemblyName>Dalamud.LiquidGlass</AssemblyName>
+    <RootNamespace>Dalamud.LiquidGlass</RootNamespace>
+    <Version>0.1.0.0</Version>
+    <Authors>岚玉棠</Authors>
+    <Company>岚玉棠</Company>
+    <Copyright>Copyright © 2026 岚玉棠</Copyright>
+    <RepositoryUrl>https://github.com/Dragonw233/Dalamud.LiquidGlass</RepositoryUrl>
+    <Description>Next-Gen Declarative DX11 Liquid Glass UI Engine for FFXIV Dalamud</Description>
+    <!-- 默认优先国服 XIVLauncherCN，如使用国际服可通过 dotnet build -p:Use_Dalamud_CN=false 切换 -->
+    <Use_Dalamud_CN Condition="'$(Use_Dalamud_CN)' == ''">true</Use_Dalamud_CN>
+    <!-- 开发阶段可按需打包，避免缺少原生 DLL 时 DalamudPackager 报错 -->
+    <Use_DalamudPackager Condition="'$(Configuration)' == 'Debug'">false</Use_DalamudPackager>
+  </PropertyGroup>
+
+  <!-- 若 CMake 已编译出 LiquidGlassEngine.dll，自动将其随构建复制到卫月插件输出目录 -->
+  <Target Name="CopyNativeLiquidGlassEngine" AfterTargets="Build">
+    <PropertyGroup>
+      <NativeReleaseDll>$(MSBuildThisFileDirectory)..\..\build\bin\Release\LiquidGlassEngine.dll</NativeReleaseDll>
+      <NativeDebugDll>$(MSBuildThisFileDirectory)..\..\build\bin\Debug\LiquidGlassEngine.dll</NativeDebugDll>
+      <NativeFlatDll>$(MSBuildThisFileDirectory)..\..\build\bin\LiquidGlassEngine.dll</NativeFlatDll>
+    </PropertyGroup>
+
+    <Copy SourceFiles="$(NativeReleaseDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="Exists('$(NativeReleaseDll)')" />
+    <Copy SourceFiles="$(NativeDebugDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="!Exists('$(NativeReleaseDll)') And Exists('$(NativeDebugDll)')" />
+    <Copy SourceFiles="$(NativeFlatDll)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" Condition="!Exists('$(NativeReleaseDll)') And !Exists('$(NativeDebugDll)') And Exists('$(NativeFlatDll)')" />
+  </Target>
+
+</Project>

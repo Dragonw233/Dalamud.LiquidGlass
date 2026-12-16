@@ -1,0 +1,16 @@
+# Build & Toolchain artifacts
+.toolchain/
+build/
+**/bin/
+**/obj/
+*.user
+.vs/
+.idea/
+
+# Runtime shadow copies of the native engine DLL
+**/.native_shadow/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

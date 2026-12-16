@@ -1,0 +1,44 @@
+{
+  "id": "glacier-aether",
+  "name": "冰川星晶",
+  "fontFamily": "Microsoft YaHei UI",
+  "colors": {
+    "accentTop": "#47C2FFF0",
+    "accentBottom": "#247AEBF0",
+    "accentGlow": "#3DB8FF75",
+    "secondaryTop": "#3DEBB3F0",
+    "secondaryBottom": "#1AAE80F0",
+    "dangerTop": "#FF6675F0",
+    "dangerBottom": "#CC2E47F0",
+    "glassTintTop": "#B8DBFFFF",
+    "glassTintBottom": "#14213DFF",
+    "textPrimary": "#FFFFFFFF",
+    "textSecondary": "#EDF5FFF0",
+    "textMuted": "#D6E6F5D6",
+    "textSuccess": "#6BFFB3FF",
+    "textWarning": "#FFD670FF"
+  },
+  "optics": {
+    "blurAmount": 0.46,
+    "refractionStrength": 32.0,
+    "bevelWidth": 30.0,
+    "chromaticDispersion": 0.22,
+    "specularIntensity": 1.38,
+    "vibrancy": 1.24,
+    "noiseIntensity": 0.016,
+    "tintDensity": 0.18
+  },
+  "springs": {
+    "windowDragOmega": 26.0,
+    "windowDragZeta": 0.56,
+    "scaleOmega": 32.0,
+    "scaleZeta": 0.46,
+    "layoutOmega": 24.0,
+    "layoutZeta": 0.66
+  },
+  "radii": {
+    "windowRadius": 26.0,
+    "cardRadius": 18.0,
+    "controlRadius": 12.0
+  }
+}
