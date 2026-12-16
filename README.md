@@ -8,6 +8,31 @@
 [![Dalamud API 15](https://img.shields.io/badge/Dalamud-API%2015-blueviolet.svg)](https://github.com/ottercorp/Dalamud)
 [![Platform x64](https://img.shields.io/badge/platform-x64-lightgrey.svg)](#环境要求)
 
+![LiquidGlass 工作台实机截图：液态玻璃面板、水滴透镜与实时背景模糊](docs/images/hero.jpg)
+
+---
+
+## 界面预览
+
+> 以下截图与动图均截取自本仓库示例插件在 FFXIV 中的实机运行画面（2560×1440 全屏，`/lg` 工作台）。
+
+### 演示动图
+
+![工作台演示：悬停弹簧按钮、拖动窗口宽度滑块、组件交互、事件冒泡、四套主题切换与遥测页](docs/images/demo.gif)
+
+演示流程：Flexbox 页悬停弹簧与拖动窗口宽度滑块 → FFXIV 组件页点击护盾按钮并切换开关 → 事件冒泡链点击「允许冒泡 / StopPropagation」→ 四套 JSON 主题依次切换 → 全链路遥测页 → 回到 Flexbox 页。
+
+### 页面截图
+
+| | |
+| --- | --- |
+| **Flexbox 弹簧排版**<br>![Flexbox 实验室实机截图](docs/images/showcase-flexbox.png) | **FFXIV 声明式组件库**<br>![组件库实机截图](docs/images/showcase-components.png) |
+| **事件冒泡链**<br>![事件冒泡实机截图](docs/images/showcase-events.png) | **全链路遥测**<br>![遥测页实机截图](docs/images/showcase-telemetry.png) |
+
+### 四套内置主题
+
+![四套内置 JSON 主题实机对比：冰川星晶、卫月绯琉、拂晓流金、翡翠幻晶](docs/images/showcase-themes.png)
+
 ---
 
 ## 这是什么
@@ -66,7 +91,8 @@
 │  ├─ 接入指南.md                         在自有插件中接入引擎
 │  ├─ 二次开发注意事项.md                  架构约束、坑位与发布检查
 │  ├─ 主题与组件参考.md                    主题 JSON 与组件 API 速查
-│  └─ examples/BasicPanel.cs              最小可运行接入示例
+│  ├─ examples/BasicPanel.cs              最小可运行接入示例
+│  └─ images/                             实机截图、主题拼图与演示动图
 ├─ build.ps1                              一键混合构建（原生 + C#）
 ├─ CMakeLists.txt                         顶层 CMake
 ├─ Directory.Build.props                  公共 MSBuild 属性（x64、Nullable、unsafe）
